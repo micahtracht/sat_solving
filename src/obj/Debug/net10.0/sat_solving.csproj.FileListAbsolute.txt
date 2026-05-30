@@ -1,0 +1,14 @@
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.GeneratedMSBuildEditorConfig.editorconfig
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.AssemblyInfoInputs.cache
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.AssemblyInfo.cs
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.csproj.CoreCompileInputs.cache
+/home/sl33p/sat_solving/src/bin/Debug/net10.0/sat_solving
+/home/sl33p/sat_solving/src/bin/Debug/net10.0/sat_solving.deps.json
+/home/sl33p/sat_solving/src/bin/Debug/net10.0/sat_solving.runtimeconfig.json
+/home/sl33p/sat_solving/src/bin/Debug/net10.0/sat_solving.dll
+/home/sl33p/sat_solving/src/bin/Debug/net10.0/sat_solving.pdb
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.dll
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/refint/sat_solving.dll
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.pdb
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.genruntimeconfig.cache
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/ref/sat_solving.dll
