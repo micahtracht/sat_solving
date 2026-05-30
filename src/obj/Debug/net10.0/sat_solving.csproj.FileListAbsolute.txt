@@ -12,3 +12,4 @@
 /home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.pdb
 /home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.genruntimeconfig.cache
 /home/sl33p/sat_solving/src/obj/Debug/net10.0/ref/sat_solving.dll
+/home/sl33p/sat_solving/src/obj/Debug/net10.0/sat_solving.sourcelink.json

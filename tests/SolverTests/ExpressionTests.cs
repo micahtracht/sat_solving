@@ -6,7 +6,7 @@ public class ExpressionTests
     [Fact]
     public void Evaluate_LeafExpression_ReturnsLeafTruthValue()
     {
-        var expression = new BooleanExpression(true);
+        var expression = new BooleanExpression(new Node(true));
 
         var result = expression.Evaluate();
 
@@ -20,12 +20,12 @@ public class ExpressionTests
         var orOperator = new Operator(OperatorKind.Or);
 
         var leftExpression = new BooleanExpression(
-            new BooleanExpression(true),
-            new BooleanExpression(false),
+            new BooleanExpression(new Node(true)),
+            new BooleanExpression(new Node(false)),
             orOperator);
         var rightExpression = new BooleanExpression(
-            new BooleanExpression(true),
-            new BooleanExpression(true),
+            new BooleanExpression(new Node(true)),
+            new BooleanExpression(new Node(true)),
             andOperator);
         var expression = new BooleanExpression(leftExpression, rightExpression, andOperator);
 
@@ -51,10 +51,10 @@ public class ExpressionTests
     {
         var expression = new BooleanExpression(
             new BooleanExpression(
-                new BooleanExpression(true),
-                new BooleanExpression(false),
+                new BooleanExpression(new Node(true)),
+                new BooleanExpression(new Node(false)),
                 new Operator(OperatorKind.Or)),
-            new BooleanExpression(false),
+            new BooleanExpression(new Node(false)),
             new Operator(OperatorKind.And));
 
         var result = expression.ToString();

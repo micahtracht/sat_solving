@@ -99,3 +99,4 @@
 /home/sl33p/sat_solving/tests/SolverTests/obj/Debug/net10.0/Solver.Tests.pdb
 /home/sl33p/sat_solving/tests/SolverTests/obj/Debug/net10.0/Solver.Tests.genruntimeconfig.cache
 /home/sl33p/sat_solving/tests/SolverTests/obj/Debug/net10.0/ref/Solver.Tests.dll
+/home/sl33p/sat_solving/tests/SolverTests/obj/Debug/net10.0/Solver.Tests.sourcelink.json

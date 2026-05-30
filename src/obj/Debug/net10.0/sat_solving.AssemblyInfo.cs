@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sat_solving")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd21be8d0285613d24299117931cdefe1759418a")]
 [assembly: System.Reflection.AssemblyProductAttribute("sat_solving")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sat_solving")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
