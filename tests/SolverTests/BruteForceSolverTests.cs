@@ -44,4 +44,21 @@ public class BruteForceSolverTests
         Assert.False(expression.Evaluate());
         Assert.All(expression.Nodes, node => Assert.False(node.TruthValue));
     }
+
+    [Fact]
+    public void BruteforceSolver_RepeatedNode_AssignsVariableOnce()
+    {
+        var node = new Node(false);
+        var expression = new BooleanExpression(
+            new BooleanExpression(node),
+            new BooleanExpression(node),
+            new Operator(OperatorKind.And));
+
+        var result = BruteForce.BruteforceSolver(expression);
+
+        Assert.NotNull(result);
+        var assignment = Assert.Single(result);
+        Assert.True(assignment.TruthValue);
+        Assert.False(node.TruthValue);
+    }
 }

@@ -61,4 +61,33 @@ public class ExpressionTests
 
         Assert.Equal("((T) Or (F)) And (F)", result);
     }
+
+    [Fact]
+    public void Constructor_RepeatedNode_KeepsDuplicateOccurrences()
+    {
+        var node = new Node(false);
+        var expression = new BooleanExpression(
+            new BooleanExpression(node),
+            new BooleanExpression(node),
+            new Operator(OperatorKind.And));
+
+        Assert.Equal(2, expression.Nodes.Count);
+        Assert.Same(expression.Nodes[0], expression.Nodes[1]);
+    }
+
+    [Fact]
+    public void CopyConstructor_RepeatedNode_ReusesCopiedNodeForEachOccurrence()
+    {
+        var node = new Node(false);
+        var expression = new BooleanExpression(
+            new BooleanExpression(node),
+            new BooleanExpression(node),
+            new Operator(OperatorKind.And));
+
+        var copy = new BooleanExpression(expression);
+
+        Assert.Equal(2, copy.Nodes.Count);
+        Assert.Same(copy.Nodes[0], copy.Nodes[1]);
+        Assert.NotSame(node, copy.Nodes[0]);
+    }
 }
