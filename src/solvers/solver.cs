@@ -5,7 +5,7 @@ public class BruteForce
     public static List<Node>? BruteforceSolver(BooleanExpression boolExp)
     {
         BooleanExpression boolExpCopy = new BooleanExpression(boolExp);
-        List<Node> nodeList = boolExpCopy.Nodes;
+        List<Node> nodeList = boolExpCopy.Nodes.Distinct().ToList();
         int listLength = nodeList.Count;
         
         for(int mask = 0; mask < (1 << listLength); mask++)

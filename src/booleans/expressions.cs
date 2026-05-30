@@ -99,11 +99,11 @@ public class BooleanExpression
     public BooleanExpression? RightExpression { get; }
     public Operator? Op { get; }
     public List<Node> Nodes { get; }
-    public BooleanExpression(bool val)
+    public BooleanExpression(Node node)
     {
         IsLeaf = true;
-        Leaf = new Node(val);
-        Nodes = new List<Node> { Leaf };
+        Leaf = node;
+        Nodes = new List<Node> { node };
         LeftExpression = null;
         RightExpression = null;
         Op = null;
@@ -112,7 +112,7 @@ public class BooleanExpression
     {
         IsLeaf = false;
         Leaf = null;
-        Nodes = [.. LeftExp.Nodes, .. RightExp.Nodes];
+        Nodes = [.. LeftExp.Nodes.Concat(RightExp.Nodes).Distinct()];
         LeftExpression = LeftExp;  
         RightExpression = RightExp; 
         Op = op;
